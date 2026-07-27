@@ -1,4 +1,6 @@
 ajur.github.io
 ==============
 
-Personal page
+Old Personal page - archival.
+
+Current page at https://ajur.pl
